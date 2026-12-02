@@ -19,6 +19,11 @@
       "name": "ahorro-tokens",
       "description": "Plugin propio: frena lecturas enormes, contexto conciso y comando /ahorro para gastar menos tokens",
       "source": "./plugins/ahorro-tokens"
+    },
+    {
+      "name": "tutor-daw",
+      "description": "Plugin propio: tutor DAW 1 (HTML/CSS, Java, MySQL, Eclipse, VS Code) con /ejercicio, /corrige y /simulacro",
+      "source": "./plugins/tutor-daw"
     }
   ]
 }
