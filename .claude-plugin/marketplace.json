@@ -1,12 +1,24 @@
 {
   "name": "plugins-comunidad",
-  "owner": { "name": "amantxy" },
-  "metadata": { "description": "Mis plugins de la comunidad para Claude" },
+  "owner": {
+    "name": "amantxy"
+  },
+  "metadata": {
+    "description": "Mis plugins de la comunidad para Claude"
+  },
   "plugins": [
     {
       "name": "mempalace",
       "description": "Memoria local de proyectos y conversaciones con búsqueda semántica y hooks de auto-guardado (MIT)",
-      "source": { "source": "github", "repo": "MemPalace/mempalace" }
+      "source": {
+        "source": "github",
+        "repo": "MemPalace/mempalace"
+      }
+    },
+    {
+      "name": "ahorro-tokens",
+      "description": "Plugin propio: frena lecturas enormes, contexto conciso y comando /ahorro para gastar menos tokens",
+      "source": "./plugins/ahorro-tokens"
     }
   ]
 }

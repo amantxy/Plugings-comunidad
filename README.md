@@ -37,6 +37,13 @@ claude plugin install <plugin>@plugins-comunidad
 3. Haz commit y push a la rama principal.
 4. Actualiza el marketplace en local: `claude plugin marketplace update plugins-comunidad`.
 
+## Plugins propios
+
+- **ahorro-tokens** (`plugins/ahorro-tokens`): hook que bloquea lecturas enormes de archivos
+  (más de 100 KB sin `offset`/`limit`, lockfiles, `node_modules`, minificados), reglas breves de
+  respuesta concisa al iniciar la sesión, skill `ahorro-tokens` y comando `/ahorro`.
+  Sin red, solo Python 3 estándar. Se desactiva con `AHORRO_TOKENS_OFF=1`.
+
 ## Candidatos pendientes de revisar
 
 - **MemPalace** — https://github.com/MemPalace/mempalace — memoria local de proyectos y conversaciones.

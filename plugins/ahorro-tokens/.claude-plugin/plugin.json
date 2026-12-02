@@ -1,0 +1,7 @@
+{
+  "name": "ahorro-tokens",
+  "version": "0.1.0",
+  "description": "Reduce el gasto de tokens: frena lecturas enormes de archivos, recuerda reglas de respuesta concisa y audita el contexto del proyecto. Sin red, solo biblioteca estándar de Python.",
+  "author": { "name": "amantxy" },
+  "license": "MIT"
+}

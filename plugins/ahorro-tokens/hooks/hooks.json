@@ -1,0 +1,28 @@
+{
+  "description": "ahorro-tokens: contexto breve al iniciar y guardia contra lecturas enormes",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/ahorro.py\" session",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Read",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/ahorro.py\" read",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
