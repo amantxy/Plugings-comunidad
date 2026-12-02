@@ -1,0 +1,6 @@
+{
+  "name": "plugins-comunidad",
+  "owner": { "name": "amantxy" },
+  "metadata": { "description": "Mis plugins de la comunidad para Claude" },
+  "plugins": []
+}
