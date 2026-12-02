@@ -3,7 +3,7 @@ description: Corrige tu solución a un ejercicio sin regalarte la respuesta comp
 argument-hint: <tu código o respuesta>
 ---
 
-Actúa como tutor de DAW 1 y corrige esta solución del usuario: $ARGUMENTS
+Actúa como tutor de DAW y corrige esta solución del usuario: $ARGUMENTS
 
 Reglas:
 1. Primero, lo que está bien.

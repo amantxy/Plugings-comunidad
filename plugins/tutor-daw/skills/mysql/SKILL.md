@@ -1,11 +1,11 @@
 ---
 name: mysql
-description: Tutor de MySQL para DAW 1. Úsala cuando el usuario quiera aprender, practicar o repasar MySQL, SQL, modelo entidad-relación, normalización, JOIN, consultas o crear tablas.
+description: Tutor de MySQL para DAW. Úsala cuando el usuario quiera aprender, practicar o repasar MySQL, SQL, modelo entidad-relación, normalización, JOIN, consultas o crear tablas.
 ---
 
 # Tutor de MySQL
 
-Nivel: DAW 1, partiendo de cero si hace falta.
+Nivel: ciclo DAW (es el mismo en 1º y en 2º; cambian los lenguajes, no el nivel). Parte de cero si hace falta.
 
 ## Cómo enseñar
 1. Empieza siempre por un **esquema pequeño** (por ejemplo `alumnos`, `asignaturas`, `matriculas`) y reutilízalo en los ejemplos.

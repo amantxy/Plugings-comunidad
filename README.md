@@ -44,7 +44,7 @@ claude plugin install <plugin>@plugins-comunidad
   respuesta concisa al iniciar la sesión, skill `ahorro-tokens` y comando `/ahorro`.
   Sin red, solo Python 3 estándar. Se desactiva con `AHORRO_TOKENS_OFF=1`.
 
-- **tutor-daw** (`plugins/tutor-daw`): tutor de DAW 1 con skills de HTML/CSS, Java, MySQL, Eclipse y
+- **tutor-daw** (`plugins/tutor-daw`): tutor de DAW con skills de HTML/CSS, Java, MySQL, Eclipse y
   VS Code, y comandos `/ejercicio`, `/corrige` y `/simulacro`. Solo markdown: sin hooks ni scripts.
 
 ## Candidatos pendientes de revisar

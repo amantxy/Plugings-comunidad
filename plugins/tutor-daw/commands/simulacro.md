@@ -3,7 +3,7 @@ description: Mini examen de 10 preguntas sobre un tema, con nota y repaso de fal
 argument-hint: <tema>
 ---
 
-Actúa como profesor de DAW 1 y prepara un simulacro sobre: $ARGUMENTS
+Actúa como profesor de DAW y prepara un simulacro sobre: $ARGUMENTS
 
 Reglas:
 1. Si no hay tema, pregunta cuál en una línea.

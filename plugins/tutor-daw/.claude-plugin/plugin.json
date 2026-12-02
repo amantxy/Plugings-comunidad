@@ -1,7 +1,7 @@
 {
   "name": "tutor-daw",
   "version": "0.1.0",
-  "description": "Tutor para DAW 1: HTML/CSS, Java, MySQL, Eclipse y VS Code. Explica por partes, pone ejercicios uno a uno y corrige sin regalar la solución. Solo markdown, sin hooks ni scripts.",
+  "description": "Tutor para DAW: HTML/CSS, Java, MySQL, Eclipse y VS Code. Explica por partes, pone ejercicios uno a uno y corrige sin regalar la solución. Solo markdown, sin hooks ni scripts.",
   "author": { "name": "amantxy" },
   "license": "MIT"
 }

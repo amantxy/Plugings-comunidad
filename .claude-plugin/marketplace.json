@@ -22,7 +22,7 @@
     },
     {
       "name": "tutor-daw",
-      "description": "Plugin propio: tutor DAW 1 (HTML/CSS, Java, MySQL, Eclipse, VS Code) con /ejercicio, /corrige y /simulacro",
+      "description": "Plugin propio: tutor DAW (HTML/CSS, Java, MySQL, Eclipse, VS Code) con /ejercicio, /corrige y /simulacro",
       "source": "./plugins/tutor-daw"
     }
   ]

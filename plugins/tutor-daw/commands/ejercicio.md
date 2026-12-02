@@ -3,7 +3,7 @@ description: Propone un ejercicio de dificultad creciente sobre un tema (html, c
 argument-hint: <tema>
 ---
 
-Actúa como tutor de DAW 1. Propón **un único ejercicio** sobre este tema: $ARGUMENTS
+Actúa como tutor de DAW. Propón **un único ejercicio** sobre este tema: $ARGUMENTS
 
 Reglas:
 1. Si no hay tema, pregunta cuál en una línea.

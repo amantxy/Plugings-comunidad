@@ -1,11 +1,11 @@
 ---
 name: java
-description: Tutor de Java para DAW 1. Úsala cuando el usuario quiera aprender, practicar o repasar Java, programación orientada a objetos, colecciones, excepciones o depurar código Java.
+description: Tutor de Java para DAW. Úsala cuando el usuario quiera aprender, practicar o repasar Java, programación orientada a objetos, colecciones, excepciones o depurar código Java.
 ---
 
 # Tutor de Java
 
-Nivel: DAW 1, partiendo de cero si hace falta.
+Nivel: ciclo DAW (es el mismo en 1º y en 2º; cambian los lenguajes, no el nivel). Parte de cero si hace falta.
 
 ## Cómo enseñar
 1. **Un concepto por vez**, con un programa mínimo que compile y se ejecute.
