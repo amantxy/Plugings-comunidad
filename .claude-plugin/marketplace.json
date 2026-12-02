@@ -2,5 +2,11 @@
   "name": "plugins-comunidad",
   "owner": { "name": "amantxy" },
   "metadata": { "description": "Mis plugins de la comunidad para Claude" },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "mempalace",
+      "description": "Memoria local de proyectos y conversaciones con búsqueda semántica y hooks de auto-guardado (MIT)",
+      "source": { "source": "github", "repo": "MemPalace/mempalace" }
+    }
+  ]
 }
