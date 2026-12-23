@@ -47,6 +47,21 @@ claude plugin install <plugin>@plugins-comunidad
 - **tutor-daw** (`plugins/tutor-daw`): tutor de DAW con skills de HTML/CSS, Java, MySQL, Eclipse y
   VS Code, y comandos `/ejercicio`, `/corrige` y `/simulacro`. Solo markdown: sin hooks ni scripts.
 
+## Recursos para animar con Claude
+
+No son plugins: se clonan o se copian sus prompts. El plugin `lemo-opuscar` sí está en el marketplace.
+Fuente de la lista: reel de @dongeeexplica (https://www.instagram.com/reel/Dgdqk6sx_P6/).
+
+| Recurso | Qué es | Licencia |
+|---|---|---|
+| [mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15) | 15 estilos de motion graphics con película y prompt | MIT |
+| [ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase) | Kit para animar personajes, con guía para el modelo | MIT |
+| [opus-video-prompts](https://github.com/joeseesun/opus-video-prompts) | Prompts y casos públicos (en chino) | Sin licencia |
+| [awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) | Vídeos virales con su prompt | Ver LICENSE |
+| [awesome-claude-5-5-videos](https://github.com/athemeroy/awesome-claude-5-5-videos) | Guía para hacer vídeos con Claude | Ver LICENSE |
+| [pdoom-video](https://github.com/mexicat/pdoom-video) | Videoclip en código con letra tipo karaoke | Ver LICENSE |
+| [PDoomVideo](https://github.com/JohnHeibel/PDoomVideo) | Otro videoclip de la misma canción | Sin licencia |
+
 ## Candidatos pendientes de revisar
 
 - **MemPalace** — https://github.com/MemPalace/mempalace — memoria local de proyectos y conversaciones.

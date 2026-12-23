@@ -24,6 +24,15 @@
       "name": "tutor-daw",
       "description": "Plugin propio: tutor DAW (HTML/CSS, Java, MySQL, Eclipse, VS Code) con /ejercicio, /corrige y /simulacro",
       "source": "./plugins/tutor-daw"
+    },
+    {
+      "name": "lemo-opuscar",
+      "description": "Películas cortas hechas en código con estilos predefinidos (MIT y CC BY-NC 4.0); descarga su librería y dependencias al usarlo",
+      "source": {
+        "source": "git-subdir",
+        "url": "lemomo-ai/lemo-opuscar",
+        "path": "plugin"
+      }
     }
   ]
 }
